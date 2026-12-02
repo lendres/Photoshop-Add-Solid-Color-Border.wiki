@@ -1,19 +1,32 @@
 # Installation
 
-Add Border is a single script file, `Add Border.jsx`. Photoshop scripts aren't imported; Photoshop either finds them in its **Scripts** folder or runs them from a file you pick.
+The project has two script files:
 
-## 1. Download the script
+- `Add Border.jsx` adds the border.
+- `Remove Border.jsx` (optional companion) restores the original crop and can delete the border layer.
+- `Edit Border Presets.jsx` (optional companion) adds, edits and deletes the border width presets.
 
-Download [`src/Add Border.jsx`](https://github.com/lendres/Photoshop-Add-Solid-Color-Border/blob/main/src/Add%20Border.jsx) from the repository (use the **Download raw file** button on that page).
+There's also a settings file, `Add Border Presets.txt`, which holds the border width presets. It isn't a script: it just has to sit in the same folder as `Add Border.jsx`. Without it, Add Border still works, but the **Preset** option is disabled.
 
-Make sure the file name still ends in `.jsx`. Some browsers or editors add `.txt`, which stops Photoshop from recognizing it.
+Photoshop scripts aren't imported; Photoshop either finds them in its **Scripts** folder or runs them from a file you pick. Each script is installed the same way.
+
+## 1. Download the scripts
+
+Download these from the repository (use the **Download raw file** button on each page):
+
+- [`src/Add Border.jsx`](https://github.com/lendres/Photoshop-Add-Solid-Color-Border/blob/main/src/Add%20Border.jsx)
+- [`src/Remove Border.jsx`](https://github.com/lendres/Photoshop-Add-Solid-Color-Border/blob/main/src/Remove%20Border.jsx) (optional)
+- [`src/Edit Border Presets.jsx`](https://github.com/lendres/Photoshop-Add-Solid-Color-Border/blob/main/src/Edit%20Border%20Presets.jsx) (optional)
+- [`src/Add Border Presets.txt`](https://github.com/lendres/Photoshop-Add-Solid-Color-Border/blob/main/src/Add%20Border%20Presets.txt) (border width presets)
+
+Make sure each file name still ends in `.jsx`. Some browsers or editors add `.txt`, which stops Photoshop from recognizing it.
 
 ## 2. Copy it to Photoshop's Scripts folder (recommended)
 
-Installing the script this way adds **Add Border** to the **File › Scripts** menu permanently.
+Installing the scripts this way adds **Add Border** (and **Remove Border** and **Edit Border Presets**) to the **File › Scripts** menu permanently.
 
 1. Close Photoshop.
-2. Copy `Add Border.jsx` into the `Presets\Scripts` folder inside your Photoshop installation:
+2. Copy `Add Border.jsx`, `Remove Border.jsx`, `Edit Border Presets.jsx` and `Add Border Presets.txt` into the `Presets\Scripts` folder inside your Photoshop installation:
    - **Windows:** `C:\Program Files\Adobe\Adobe Photoshop <version>\Presets\Scripts`
    - **macOS:** `/Applications/Adobe Photoshop <version>/Presets/Scripts`
 
@@ -22,7 +35,7 @@ Installing the script this way adds **Add Border** to the **File › Scripts** m
 
 ### Running it
 
-Open a photo and choose **File › Scripts › Add Border**.
+Open a photo and choose **File › Scripts › Add Border**. To restore the original crop later, open the bordered file and choose **File › Scripts › Remove Border**.
 
 You only need to do this installation once. Photoshop finds the script every time it starts, and it rereads the file each time it runs, so replacing the file with a newer version takes effect on the next run. A restart is only needed when a script is added, renamed or removed.
 
@@ -35,7 +48,7 @@ You only need to do this installation once. Photoshop finds the script every tim
 
 Use this if you can't copy the file into the Photoshop folder (for example, no administrator rights), or if the script doesn't appear in the menu.
 
-1. Save `Add Border.jsx` anywhere, for example a folder in your Documents.
+1. Save `Add Border.jsx` anywhere, for example a folder in your Documents. Put `Add Border Presets.txt` (and `Edit Border Presets.jsx`, if you use it) in the same folder. Edit Border Presets edits the presets file in its own folder, so keep the two together.
 2. Open a photo in Photoshop.
 3. Choose **File › Scripts › Browse…** and select `Add Border.jsx`.
 
@@ -61,4 +74,4 @@ An action only contains a reference to the script, not the script itself. Anyone
 
 ## Uninstalling
 
-Delete `Add Border.jsx` from the `Presets\Scripts` folder and restart Photoshop.
+Delete `Add Border.jsx`, `Remove Border.jsx`, `Edit Border Presets.jsx` and `Add Border Presets.txt` from the `Presets\Scripts` folder and restart Photoshop.
